@@ -37,7 +37,11 @@ const Avatar = () => {
   );
 };
 
+// Start loads at module import time, not during render. Loading inside render
+// updates drei's useProgress store mid-render, which triggers React's
+// "Cannot update a component while rendering a different component" warning.
 useGLTF.preload("/avatar/62c7f76c48960be56e11f85f.glb");
+useFBX.preload("/avatar/animations/Sitting.fbx");
 
 const AvatarCanvas = () => {
   return (

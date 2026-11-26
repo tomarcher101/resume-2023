@@ -5,6 +5,6 @@ import play from "./play.jpeg";
 import plum from "./plum.webp";
 import akcelo from "./akcelo.png";
 import archa from "./archa.jpg";
-import bike from "./bikepacking.png";
+import bike from "./bike.png";
 
 export { codeCamp, daltonMaag, fireTech, play, plum, akcelo, archa, bike };

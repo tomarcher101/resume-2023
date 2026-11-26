@@ -118,8 +118,8 @@ export const experiences: Experience[] = [
     companyName: "",
     link: "https://instagram.com/2hot2handlebar",
     icon: bike,
-    iconBg: "#13294C",
-    iconClass: "h-[36px] w-[30px] rounded-lg",
+    iconBg: "#FFFFFF",
+    iconClass: "h-[40px] w-[40px] rounded-xl",
     date: "December 2025 - November 2026",
     points: [
       {
