@@ -13,7 +13,7 @@ const Contact = () => {
         </motion.div>
         <motion.div
           variants={fadeIn("left", 0.1, 1)}
-          className="flex flex-col gap-2 text-center mt-4"
+          className="mt-4 flex flex-col gap-2 text-center"
         >
           <p className={styles.cardText}>AUS: +61 (0) 427 283 676</p>
           <p className={styles.cardText}>UK: +44 (0) 7508 236582</p>

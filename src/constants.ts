@@ -14,7 +14,16 @@ import {
   docker,
   nextjs,
 } from "@/assets/tech";
-import { codeCamp, daltonMaag, fireTech, play, plum, akcelo } from "@/assets/companies";
+import {
+  codeCamp,
+  daltonMaag,
+  fireTech,
+  play,
+  plum,
+  akcelo,
+  archa,
+  bike,
+} from "@/assets/companies";
 import escapeRoomQuiz from "@/assets/projects/escape-rooms/quiz.png";
 import beyondJourney from "@/assets/projects/beyond-assessments/journey.png";
 import beyondAchievements from "@/assets/projects/beyond-assessments/achievements.png";
@@ -105,7 +114,37 @@ export const technologies: Technology[] = [
 
 export const experiences: Experience[] = [
   {
-    title: "Senior Frontend Developer",
+    title: "Career Break - Cycling from Singapore to the UK",
+    companyName: "",
+    link: "https://instagram.com/2hot2handlebar",
+    icon: bike,
+    iconBg: "#13294C",
+    iconClass: "h-[36px] w-[30px] rounded-lg",
+    date: "December 2025 - November 2026",
+    points: [
+      {
+        text: "Took a year out to cycle 18,000 km from Singapore to London, fundraising for the British Heart Foundation and Jessie May Trust.",
+        linkText: "Fundraising page can be found here.",
+        href: "https://givewheel.com/fundraising/19989",
+      },
+    ],
+  },
+  {
+    title: "Senior Full-Stack Engineer",
+    companyName: "Archa",
+    link: "https://archa.com.au/",
+    icon: archa,
+    iconBg: "#0032FF",
+    iconClass: "h-[75%] w-[75%] rounded-lg",
+    date: "December 2024 - December 2025",
+    points: [
+      "Led the redesign and migration of the native iOS and Android apps into a single React Native/Expo codebase, finally bringing the Android application into feature parity with iOS.",
+      "Led the front-end and mobile teams in white-labelling the platform, taking the Coles for Business app from idea to launch in under a year.",
+      "Owned the design, development and deployment of back-end features in Python/Django as needed.",
+    ],
+  },
+  {
+    title: "Senior Frontend Engineer",
     companyName: "Akcelo (Contract)",
     link: "https://akcelo.com/",
     icon: akcelo,
@@ -113,7 +152,7 @@ export const experiences: Experience[] = [
     iconClass: "h-[75%] w-[75%] rounded-lg",
     date: "December 2023 - Present",
     points: [
-      "Working as a Senior Frontend Developer on the McDonald's ANZ project.",
+      "Working as a Senior Frontend Engineer on the McDonald's ANZ project.",
       "Building and maintaining the software used in McDonald's DriveThrus and instore throughout Australia and New Zealand.",
     ],
   },

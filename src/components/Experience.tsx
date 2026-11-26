@@ -2,7 +2,7 @@ import { styles } from "@/styles";
 import { experiences } from "@/constants";
 import { textVariant } from "@/utils/motion";
 import SectionWrapper from "@/hoc/SectionWrapper";
-import { Experience as TExperience } from "@/types";
+import { Experience as TExperience, ExperiencePoint } from "@/types";
 import { motion } from "framer-motion";
 import {
   VerticalTimeline,
@@ -18,7 +18,7 @@ interface ExperienceCardProps {
   companyName: string;
   iconClass: string;
   title: string;
-  points: string[];
+  points: ExperiencePoint[];
 }
 
 const ExperienceCard = ({
@@ -61,9 +61,23 @@ const ExperienceCard = ({
       </a>
     </div>
     <ul className="mt-5 flex list-disc flex-col gap-2 space-y-2 px-5">
-      {points.map((point: string, index: number) => (
+      {points.map((point: ExperiencePoint, index: number) => (
         <li key={index} className={`list-dash ${styles.cardText}`}>
-          {point}
+          {typeof point === "string" ? (
+            point
+          ) : (
+            <>
+              {point.text}{" "}
+              <a
+                href={point.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-secondary underline hover:text-[#ff6b6b]"
+              >
+                {point.linkText}
+              </a>
+            </>
+          )}
         </li>
       ))}
     </ul>

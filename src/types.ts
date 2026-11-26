@@ -9,6 +9,10 @@ type Technology = {
   icon: string;
 };
 
+type ExperiencePoint =
+  | string
+  | { text: string; linkText: string; href: string };
+
 type Experience = {
   title: string;
   companyName: string;
@@ -17,7 +21,7 @@ type Experience = {
   iconBg: string;
   iconClass: string;
   date: string;
-  points: string[];
+  points: ExperiencePoint[];
 };
 
 type Project = {
@@ -31,4 +35,4 @@ type Project = {
   tags: string[];
 };
 
-export type { NavLink, Technology, Experience, Project };
+export type { NavLink, Technology, ExperiencePoint, Experience, Project };
