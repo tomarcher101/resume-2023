@@ -114,8 +114,7 @@ export const experiences: Experience[] = [
     date: "December 2023 - Present",
     points: [
       "Working as a Senior Frontend Developer on the McDonald's ANZ project.",
-      "Building and maintaining the software used in McDonald's DriveThrus and instore.",
-      "Responsibilities include reviewing code and mentoring junior developers",
+      "Building and maintaining the software used in McDonald's DriveThrus and instore throughout Australia and New Zealand.",
     ],
   },
   {

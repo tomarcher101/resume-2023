@@ -4,8 +4,8 @@ const Loader = () => {
   const { progress } = useProgress();
 
   return (
-    <Html>
-      <span className="canvas-load">
+    <Html center>
+      <span className="flex flex-col items-center justify-center">
         <p
           style={{
             fontSize: 14,

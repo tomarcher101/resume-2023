@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { navLinks } from "@/constants";
-import { styles } from "@/styles";
 import { motion } from "framer-motion";
 import menu from "@/assets/menu.svg";
 import close from "@/assets/close.svg";
