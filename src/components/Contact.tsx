@@ -36,7 +36,7 @@ const Contact = () => {
             </a>
           </p>
           <p className={styles.cardText}>
-            <a href="/TomArcherCV-20240413.pdf" target="_blank">
+            <a href="/Tom_Archer_CV_20261126.pdf" target="_blank">
               Download my CV
             </a>
           </p>
