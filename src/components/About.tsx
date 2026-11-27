@@ -16,18 +16,9 @@ const About = () => {
           variants={fadeIn("left", 0.1, 1)}
           className="text-md mt-4 max-w-3xl leading-6 text-secondary sm:text-xl sm:leading-8"
         >
-          I'm a software engineer based in Melbourne, currently working as a
-          freelance Full Stack Developer at{" "}
-          <a
-            href="https://akcelo.com/"
-            target="_blank"
-            className="font-bold text-white"
-          >
-            Akcelo
-          </a>
-          . I'm passionate about building products that make a positive impact
-          on people's lives and am always looking for opportunities to learn new
-          things!
+          I'm a full-stack engineer in London who loves building applications
+          and fun visual experiences. I have just finished cycling 18,000km
+          around the world, and now I'm back and looking for my next role!{" "}
         </motion.p>
       </div>
       <div className="static flex w-full items-center sm:w-[40%]">
